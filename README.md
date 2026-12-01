@@ -9,8 +9,8 @@
 | Jenniffer Marquez | Seguridad y pruebas | @jmarquezq |
 
 ## Servidores
-* **web-gNN:** `172.17.138.140` (Nginx, PHP-FPM, sitio PHP, phpMyAdmin)
-* **db-gNN:** `172.17.138.157` (MariaDB)
+* **web-g04:** `172.17.138.140` (Nginx, PHP-FPM, sitio PHP, phpMyAdmin)
+* **db-g04:** `172.17.138.157` (MariaDB)
 
 ## Arquitectura
 El cliente accede por HTTP (puerto 80) a `web-gNN` (`lemp-gNN.internal`). Nginx pasa las peticiones PHP a PHP-FPM mediante socket UNIX, y únicamente `web-gNN` se conecta a `db-gNN` por el puerto 3306.
