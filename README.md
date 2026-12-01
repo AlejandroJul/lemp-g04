@@ -13,4 +13,4 @@
 * **db-g04:** `172.17.138.157` (MariaDB)
 
 ## Arquitectura
-El cliente accede por HTTP (puerto 80) a `web-gNN` (`lemp-gNN.internal`). Nginx pasa las peticiones PHP a PHP-FPM mediante socket UNIX, y únicamente `web-gNN` se conecta a `db-gNN` por el puerto 3306.
+El cliente accede por HTTP (puerto 80) a `web-g04` (`lemp-g04.internal`). Nginx pasa las peticiones PHP a PHP-FPM mediante socket UNIX, y únicamente `web-g04` se conecta a `db-g04` por el puerto 3306.
