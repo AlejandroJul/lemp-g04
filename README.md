@@ -5,7 +5,8 @@
 
 | Julian Vergara | Coordinación e informe | @AlejandroJul |
 | Luis Vaca | Servidor de base de datos | @luisEdu-2005 |
-| Miguel Avila | Servidor web y PHP/Seguridad y pruebas | @avilalozada12-wq |
+| Miguel Avila | Servidor web y PHP  | @avilalozada12-wq |
+| Jenniffer Marquez | Seguridad y pruebas | @jmarquezq |
 
 ## Servidores
 * **web-gNN:** `172.17.138.140` (Nginx, PHP-FPM, sitio PHP, phpMyAdmin)
