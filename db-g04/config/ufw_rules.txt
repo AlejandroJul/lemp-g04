@@ -7,4 +7,5 @@ To                         Action      From
 --                         ------      ----
 22/tcp                     ALLOW IN    172.17.138.0/24           
 3306/tcp                   ALLOW IN    172.17.138.140            
+22/tcp                     ALLOW IN    172.17.44.0/24            
 
