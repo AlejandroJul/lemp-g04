@@ -71,8 +71,3 @@ $columnas = !empty($filas) ? array_keys($filas[0]) : [];
         <?php endif; ?>
     </div>
 </body>
-#Comando que usamos en web-g04
-sudo nano /var/www/lemp-g04/public/index.php
-sudo chown -R www-data:www-data /var/www/lemp-g04/public
-curl -s -o /dev/null -w "%{http_code}\n" http://localhost/index.php
-</html>
