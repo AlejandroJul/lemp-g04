@@ -1,1 +1,14 @@
 ; Ajustes PHP
+#Comandos usados en el servidor
+sudo systemctl is-active php8.5-fpm
+php -v
+ls -la /run/php/php8.5-fpm.sock
+#Comandos de verificación 
+Comandos de verificación PHP-FPM:
+sudo systemctl is-active php8.5-fpm
+php -v
+ls -la /run/php/php8.5-fpm.sock
+
+Estado verificado:
+php8.5-fpm: active
+Socket: /run/php/php8.5-fpm.sock
