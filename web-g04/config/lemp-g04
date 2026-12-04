@@ -1,1 +1,36 @@
-# Configuracion Nginx
+# Configuracion Nginx comandos utilizadospara habilitar y recargar 
+sudo nano /etc/nginx/sites-available/lemp-g04
+sudo ln -sf /etc/nginx/sites-available/lemp-g04 /etc/nginx/sites-enabled/lemp-g04
+sudo nginx -t
+sudo systemctl reload nginx
+
+# Contenido que va dentr del archivo 
+server {
+    listen 80;
+    server_name lemp-g04.internal;
+
+    root /var/www/lemp-g04/public;
+    index index.php index.html;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    location ~ \.php$ {
+        include snippets/fastcgi-php.conf;
+        fastcgi_pass unix:/run/php/php8.5-fpm.sock;
+    }
+
+    location /phpmyadmin {
+        alias /usr/share/phpmyadmin;
+        index index.php;
+
+        location ~ ^/phpmyadmin/(.+\.php)$ {
+            alias /usr/share/phpmyadmin/$1;
+            fastcgi_pass unix:/run/php/php8.5-fpm.sock;
+            fastcgi_index index.php;
+            include fastcgi_params;
+            fastcgi_param SCRIPT_FILENAME $request_filename;
+        }
+    }
+}
